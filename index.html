@@ -1,11 +1,59 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kitob qidirish va «O‘qilgan / Tekshirilgan» ro‘yxati</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+  <div class="container">
+    <header class="app-header">
+      <div class="logo-badge">📚</div>
+      <h1>Kitob qidirish va shaxsiy ro‘yxat</h1>
+      <p class="subtitle">Mavzu yoki muallif bo‘yicha kitoblarni toping va o‘qilganlarini saqlang</p>
+    </header>
+
+    <form id="search-form" class="search-box">
+      <div class="input-wrapper">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="search-input" placeholder="Kitob nomi yoki muallifni kiriting (masalan: Harry Potter)...">
+      </div>
+      <button type="submit">Qidirish</button>
+    </form>
+
+    <div id="status-message" class="status"></div>
+
+    <div class="history-section" id="history-section">
+      <div class="history-header">
+        <span>🕒 So‘nggi qidiruvlar:</span>
+      </div>
+      <div id="history-list" class="history-list"></div>
+    </div>
+
+    <div class="lists-grid">
+      <section class="panel">
+        <div class="panel-header">
+          <h2>📖 Qidiruv natijalari</h2>
+          <span class="badge" id="results-count">0</span>
+        </div>
+        <div id="search-results" class="cards-container"></div>
+      </section>
+
+      <section class="panel saved-panel">
+        <div class="panel-header">
+          <h2>✅ O‘qilgan / Tekshirilgan</h2>
+          <span class="badge badge-green" id="saved-count">0</span>
+        </div>
+        <div id="saved-books" class="cards-container"></div>
+      </section>
+    </div>
+
+    <footer class="api-footer">
+      Ma’lumotlar manbasi: <a href="https://openlibrary.org" target="_blank" rel="noopener noreferrer">Open Library API</a>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
